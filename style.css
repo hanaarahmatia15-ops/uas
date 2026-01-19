@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* ===============================
+   DEFAULT TEXT
+   =============================== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    background-color: #f6e6ff;
+    margin: 0;
+}
+
+/* ===============================
+   JUDUL & BRAND
+   =============================== */
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Pacifico', cursive;
+    font-weight: normal;
+}
+
+/* ===============================
+   NAVBAR
+   =============================== */
+.navbar {
+    background-color: #7b2cbf;
+}
+
+.navbar a {
+    color: white !important;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* ===============================
+   HERO SECTION
+   =============================== */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(123,44,191,0.8), rgba(123,44,191,0.8)),
+        url("kuku.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+/* ===============================
+   BUTTON
+   =============================== */
+.btn-custom {
+    background-color: #e0aaff;
+    color: #4a0072;
+    border-radius: 30px;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn-custom::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.2),
+        transparent
+    );
+}
+
+.btn-custom:hover::after {
+    left: 100%;
+    transition: 0.6s;
+}
+
+.btn-custom:hover {
+    transform: translateY(-6px) scale(1.05);
+}
+
+/* ===============================
+   CARD
+   =============================== */
+.card {
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+footer {
+    background-color: #7b2cbf;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===============================
+   MUSIC BUTTON
+   =============================== */
+#musicBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #e0aaff;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 9999;
+    transition: all 0.3s ease;
+}
+
+#musicBtn:hover {
+    transform: scale(1.1);
+}
+
+/* ===============================
+   SCROLL ANIMATION (FINAL)
+   =============================== */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-1 { transition-delay: 0.2s; }
+.delay-2 { transition-delay: 0.4s; }
+.delay-3 { transition-delay: 0.6s; }

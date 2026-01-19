@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Capriclawz Nail Art</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===============================
+     NAVBAR
+     =============================== -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">Capriclawz</a>
+    <a href="profile.html">Profil</a>
+  </div>
+</nav>
+
+<!-- ===============================
+     HERO
+     =============================== -->
+<section class="hero">
+  <div class="container">
+    <h1>Capriclawz Nail Art</h1>
+    <p>Nail art cantik & elegan untuk setiap momen</p>
+    <a href="profile.html" class="btn-custom">Lihat Profil</a>
+  </div>
+</section>
+
+<!-- ===============================
+     LAYANAN (ANIMASI SCROLL)
+     =============================== -->
+<section class="container my-5">
+  <h2 class="section-title">Layanan Kami</h2>
+
+  <div class="row text-center">
+
+    <div class="col-md-4 reveal delay-1">
+      <div class="card p-3">
+        <h4>Basic Nail Art</h4>
+        <p>Desain simpel & elegan</p>
+        <a href="basic.html" class="btn-custom">Lihat Galeri</a>
+      </div>
+    </div>
+
+    <div class="col-md-4 reveal delay-2">
+      <div class="card p-3">
+        <h4>Detail Nail Art</h4>
+        <p>Cat eye, 3D, chrome</p>
+        <a href="detail.html" class="btn-custom">Lihat Galeri</a>
+      </div>
+    </div>
+
+    <div class="col-md-4 reveal delay-3">
+      <div class="card p-3">
+        <h4>Press On Nails</h4>
+        <p>Nail tips & custom design</p>
+        <a href="request.html" class="btn-custom">Lihat Galeri</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===============================
+     PRICELIST
+     =============================== -->
+<section class="container my-5">
+  <h2 class="section-title">Pricelist</h2>
+
+  <table class="table table-bordered text-center">
+    <tr>
+      <th>Layanan</th>
+      <th>Harga</th>
+    </tr>
+    <tr>
+      <td>Basic Nail Art</td>
+      <td>Rp50.000</td>
+    </tr>
+    <tr>
+      <td>Detail Nail Art</td>
+      <td>Rp75.000</td>
+    </tr>
+    <tr>
+      <td>Extention Basic Nail Art</td>
+      <td>Rp75.000</td>
+    </tr>
+    <tr>
+      <td>Extention Detail Nail Art</td>
+      <td>Rp90.000</td>
+    </tr>
+    <tr>
+      <td>Add Charm</td>
+      <td>Rp0 – Rp5.000 / pcs</td>
+    </tr>
+    <tr>
+      <td>Remove Nail Art</td>
+      <td>Rp3.000 / jari</td>
+    </tr>
+    <tr>
+      <td>Remove Nail Art Extention</td>
+      <td>Rp5.000 / jari</td>
+    </tr>
+    <tr>
+      <td>Press On Nails</td>
+      <td>Start Rp50.000</td>
+    </tr>
+  </table>
+</section>
+
+<!-- GOOGLE MAPS (GPS) --> <section class="container my-5"> <h2 class="section-title">Lokasi Kami</h2> <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1674.5102119043488!2d114.87214333774789!3d-3.428126451310122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zM8KwMjUnNDIuMCJTIDExNMKwNTInMjAuOSJF!5e0!3m2!1sid!2sid!4v1768122850392!5m2!1sid!2sid" width="100%" height="300" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"> </iframe> </section>
+
+<!-- ===============================
+     FOOTER
+     =============================== -->
+<footer>
+  <p>© 2026 Capriclawz Nail Art</p>
+</footer>
+
+<!-- ===============================
+     MUSIC BUTTON
+     =============================== -->
+<button id="musicBtn" onclick="playMusic()">🎵</button>
+
+<audio id="bgMusic" loop>
+  <source src="laguu.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ===============================
+     JAVASCRIPT
+     =============================== -->
+<script>
+function playMusic() {
+  const music = document.getElementById("bgMusic");
+  music.play();
+  document.getElementById("musicBtn").style.display = "none";
+}
+
+/* Scroll Animation */
+const reveals = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("active");
+    }
+  });
+}, { threshold: 0.2 });
+
+reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
